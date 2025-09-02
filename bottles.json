@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "AquaPure Stainless Steel",
+    "capacity": "750ml",
+    "brand": "AquaPure",
+    "price": 12.99,
+    "weight": "320g",
+    "usable_life": "5 years",
+    "hot_cold_compatible": "Both"
+  },
+  {
+    "id": 2,
+    "name": "Hydro Flask Wide Mouth",
+    "capacity": "1L",
+    "brand": "Hydro Flask",
+    "price": 34.95,
+    "weight": "450g",
+    "usable_life": "7 years",
+    "hot_cold_compatible": "Both"
+  },
+  {
+    "id": 3,
+    "name": "Milton Thermosteel",
+    "capacity": "500ml",
+    "brand": "Milton",
+    "price": 9.50,
+    "weight": "280g",
+    "usable_life": "4 years",
+    "hot_cold_compatible": "Both"
+  },
+  {
+    "id": 4,
+    "name": "Nalgene Tritan",
+    "capacity": "1.5L",
+    "brand": "Nalgene",
+    "price": 15.75,
+    "weight": "210g",
+    "usable_life": "3 years",
+    "hot_cold_compatible": "Cold only"
+  },
+  {
+    "id": 5,
+    "name": "BPA-Free Plastic Bottle",
+    "capacity": "600ml",
+    "brand": "Generic",
+    "price": 4.99,
+    "weight": "150g",
+    "usable_life": "1 year",
+    "hot_cold_compatible": "Cold only"
+  }
+]
